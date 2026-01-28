@@ -1,7 +1,7 @@
 {
   "Group": "armelin1",
   "Name": "In-game Chat Death Announcer",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "Description": "Add a death announcer to the in-game chat, notifying players of deaths and their causes.",
   "Authors": [
     {
@@ -13,5 +13,8 @@
   "Dependencies": {},
   "OptionalDependencies": {},
   "DisabledByDefault": false,
-  "IncludesAssetPack": true
+  "IncludesAssetPack": true,
+  "UpdateChecker": {
+    "CurseForge": "1430720"
+  }
 }
